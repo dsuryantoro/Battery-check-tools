@@ -10,13 +10,16 @@ A lightweight, fast, and simple utility tool designed to check your laptop batte
 * **No Installation Required:** Portable `.exe` format—just download and run.
 
 ## 📥 Download
-You can download the latest compiled version (`.exe`) directly from the [Releases](../../releases) page.
+You copy the latest version (.ps1) directly from the [Releases](../../releases) page.
 
 ## 💻 How to Use
-1. Open the Releases section and download the latest available version of the PowerShell script (.ps1 file).
-2.Open Windows PowerShell ISE with Administrator privileges (right-click and select Run as administrator).
-3/Copy the PowerShell script and paste it into the PowerShell ISE script editor.
-4.Click Run Script (F5) to execute the script.
+1. Open the Releases section and download the latest available version of the PowerShell script (.ps1 )
+   
+2. Open Windows PowerShell ISE with Administrator privileges (right-click and select Run as administrator).
+ 
+3. Copy the PowerShell script and paste it into the PowerShell ISE script editor.
+
+4. Click Run Script (F5) to execute the script.
 
 Wait for the diagnostic process to complete. Your laptop's battery health information and status will then be displayed.
 
